@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="0241339e-a5f6-4e57-aa4a-c12ce26e751f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/ElBuenPintor.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/src/Clases/Pared.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/src/Clases/Superficie.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/src/Clases/Techo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/src/Clases/Ventana.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../El Buen Pintor/ElBuenPintor/src/principal/Main.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3DQ8JGLqKsUWIzAY03xKFKHf407" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0241339e-a5f6-4e57-aa4a-c12ce26e751f" name="Changes" comment="" />
+      <created>1778202864223</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778202864223</updated>
+    </task>
+    <servers />
+  </component>
+</project>

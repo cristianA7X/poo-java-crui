@@ -1,7 +1,7 @@
 import Clases.Pared;
 import Clases.Superficie;
 
-static double metroCuadrado = 4500;
+double metroCuadrado = 4500;
 void main()
 {
     var pared = new Pared(4,10);
